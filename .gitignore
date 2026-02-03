@@ -1,0 +1,20 @@
+# Node / backend
+node_modules/
+npm-debug.log*
+
+# n8n (NUNCA versionar dados internos)
+n8n_data/
+
+# Arquivos gerados (PDFs, faturas etc)
+dados/faturas/
+dados/**/*.pdf
+
+# Variáveis de ambiente
+.env
+
+# Docker
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
